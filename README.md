@@ -4,9 +4,9 @@ A beautiful, accessible number guessing game built with React featuring intellig
 
 ![React](https://img.shields.io/badge/React-18.x-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Accessibility](https://img.shields.io/badge/Accessibility-100%25-orange)
+![Accessibility](https://img.shields.io/badge/Accessibility-100%25-orange)   
 
-## 🚀 Features
+# 🚀 Features
 
 - **🎮 Smart Gameplay**: Guess numbers with real-time feedback
 - **🧠 Math Hint System**: Get intelligent hints after 3 wrong guesses
@@ -42,6 +42,15 @@ Our AI-powered hint system provides mathematical insights:
 - Divisibility rules
 - Geometric sequence hints
 
+
+
+
+
+
+
+
+
+
 ## 🚀 Quick Start
 
 ```bash
@@ -54,4 +63,6 @@ npm install
 # Start development server
 npm start
 
-# Open http://localhost:3000 to play!
+# Open http://localhost:3000 
+
+
